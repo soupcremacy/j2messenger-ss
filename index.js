@@ -1,7 +1,7 @@
 const express = require("express")
 const path    = require("path")
-const app = express()
-const port = 8080
+const app     = express()
+const port    = 80
 
 app.get("/getmessages", (req, res) => {
     res.sendFile(path.join(__dirname, "conv.json"))
